@@ -1,0 +1,5 @@
+tack.recomposable = true
+
+[inputs]
+nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+crane.url = "github:ipetkov/crane"
